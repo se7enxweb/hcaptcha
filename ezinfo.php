@@ -25,7 +25,8 @@ class hcaptchaInfo
     {
         return array(
             'Name' => "hCaptcha extension for Exponential",
-            'Version' => "1.9",
+            'Version' => "1.10",
+            'Official status' => "Supported",
             'Author' => "<a href='https://se7enx.com'>7x</a>",
             'Maintainer' => "<a href='https://se7enx.com'>7x</a>",
             'Copyright' => "Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved. Copyright (C) 2008 - 2011 Bruce Morrison",

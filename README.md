@@ -60,3 +60,4 @@ This solution is based on an original creation by Bruce Morrison.
 
 [https://github.com/se7enxweb/recaptcha](https://github.com/se7enxweb/recaptcha "https://github.com/se7enxweb/recaptcha")
 
+**Official status:** Officially Supported for Exponential 6.
